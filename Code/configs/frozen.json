@@ -1,0 +1,18 @@
+{
+  "B1": {
+    "scale": 1.0,
+    "threshold": 55.0
+  },
+  "B2": {
+    "scale": 1.15,
+    "threshold": 55.0
+  },
+  "B3": {
+    "scale": 1.15,
+    "threshold": 75.0
+  },
+  "B3-no-slope": {
+    "scale": 1.15,
+    "threshold": 75.0
+  }
+}

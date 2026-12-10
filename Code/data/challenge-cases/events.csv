@@ -1,0 +1,10 @@
+patient_id,onset_minute,recovery_minute_exclusive
+CASE-02,45,99
+CASE-03,60,76
+CASE-06,40,95
+CASE-08,60,76
+CASE-09,55,72
+CASE-10,40,56
+CASE-11,40,87
+CASE-12,40,48
+CASE-12,75,96

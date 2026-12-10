@@ -1,0 +1,44 @@
+{
+  "population": [16, 97, 75],
+  "init_minutes": 30,
+  "min_initial_readings": 24,
+  "max_initial_iqr": [3, 2, 10],
+  "stale_minutes": 5,
+  "slope_window": 15,
+  "absolute": {
+    "rr_min": 8,
+    "rr_max": 30,
+    "spo2_min": 88,
+    "hr_max": 130
+  },
+  "terms": {
+    "rr_change": {
+      "below": [null, null, -6, -2],
+      "steady": [-4, -1, 1, 4],
+      "small_rise": [1, 4, 4, 8],
+      "large_rise": [4, 8, null, null]
+    },
+    "rr_trend": {
+      "stable": [null, null, 0.04, 0.32],
+      "rising": [0.04, 0.32, null, null]
+    },
+    "spo2_drop": {
+      "none": [null, null, 0.5, 2],
+      "small": [0.5, 2, 2, 4],
+      "large": [2, 4, null, null]
+    },
+    "spo2_level": {
+      "low": [null, null, 90, 96],
+      "normal": [90, 96, null, null]
+    },
+    "hr_change": {
+      "elevated": [6, 22, null, null]
+    }
+  },
+  "persistence": 3,
+  "recovery_samples": 3,
+  "recovery_margin": 8,
+  "thresholds": [35, 45, 55, 65, 75],
+  "membership_scales": [0.85, 1, 1.15],
+  "min_dev_recall": 0.9
+}

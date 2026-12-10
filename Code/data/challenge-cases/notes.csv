@@ -1,0 +1,13 @@
+patient_id,title,stress_note
+CASE-01,Unusual stable baseline,Higher usual RR and lower usual oxygen throughout. Check for nuisance alarms.
+CASE-02,Gradual combined change,"After a quiet start, RR rises while oxygen falls. Look for a sustained alert."
+CASE-03,Abrupt slow breathing,An abrupt RR drop should activate the absolute override immediately.
+CASE-04,Two-minute artifact,A brief moderate excursion tests the three-sample persistence rule.
+CASE-05,Oxygen sensor dropout and freeze,"Oxygen disappears, then the sensor repeats one value. Both gaps must be shown as unavailable, not normal."
+CASE-06,Oxygen-only decline,Oxygen falls slowly while RR and HR stay stable. Inspect any detection delay.
+CASE-07,Isolated heart-rate rise,A sustained HR rise without respiratory change tests for nuisance alerts.
+CASE-08,Unstable initialization,Early alternating RR levels invalidate the reference. A later extreme must still alert.
+CASE-09,Incomplete initialization,Only ten initial oxygen readings exist. Check fallback and later oxygen override.
+CASE-10,Recovery before acknowledgment,Leave the alarm unacknowledged through recovery; the sound should remain latched.
+CASE-11,Acknowledgment during worsening,Acknowledge during the episode; concern should remain active while readings worsen.
+CASE-12,Two episodes after recovery,A sustained recovery separates two independently labelled episodes. Verify re-arming.

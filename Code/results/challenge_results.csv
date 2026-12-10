@@ -1,0 +1,49 @@
+method,scale,threshold,patient,scenario,minutes,events,alarms,hits,delay_sum,starts,delays
+B1,1.0,55.0,CASE-01,Unusual stable baseline,120,0,0,0,0,[],{}
+B2,1.15,55.0,CASE-01,Unusual stable baseline,120,0,1,0,0,[32],{}
+B3,1.15,75.0,CASE-01,Unusual stable baseline,120,0,0,0,0,[],{}
+B3-no-slope,1.15,75.0,CASE-01,Unusual stable baseline,120,0,0,0,0,[],{}
+B1,1.0,55.0,CASE-02,Gradual combined change,120,1,1,1,24,[69],"{""0"": 24}"
+B2,1.15,55.0,CASE-02,Gradual combined change,120,1,1,1,11,[56],"{""0"": 11}"
+B3,1.15,75.0,CASE-02,Gradual combined change,120,1,1,1,18,[63],"{""0"": 18}"
+B3-no-slope,1.15,75.0,CASE-02,Gradual combined change,120,1,1,1,18,[63],"{""0"": 18}"
+B1,1.0,55.0,CASE-03,Abrupt slow breathing,120,1,1,1,0,[60],"{""0"": 0}"
+B2,1.15,55.0,CASE-03,Abrupt slow breathing,120,1,1,1,0,[60],"{""0"": 0}"
+B3,1.15,75.0,CASE-03,Abrupt slow breathing,120,1,1,1,0,[60],"{""0"": 0}"
+B3-no-slope,1.15,75.0,CASE-03,Abrupt slow breathing,120,1,1,1,0,[60],"{""0"": 0}"
+B1,1.0,55.0,CASE-04,Two-minute artifact,120,0,0,0,0,[],{}
+B2,1.15,55.0,CASE-04,Two-minute artifact,120,0,0,0,0,[],{}
+B3,1.15,75.0,CASE-04,Two-minute artifact,120,0,0,0,0,[],{}
+B3-no-slope,1.15,75.0,CASE-04,Two-minute artifact,120,0,0,0,0,[],{}
+B1,1.0,55.0,CASE-05,Oxygen sensor dropout and freeze,120,0,0,0,0,[],{}
+B2,1.15,55.0,CASE-05,Oxygen sensor dropout and freeze,120,0,0,0,0,[],{}
+B3,1.15,75.0,CASE-05,Oxygen sensor dropout and freeze,120,0,0,0,0,[],{}
+B3-no-slope,1.15,75.0,CASE-05,Oxygen sensor dropout and freeze,120,0,0,0,0,[],{}
+B1,1.0,55.0,CASE-06,Oxygen-only decline,120,1,1,1,24,[64],"{""0"": 24}"
+B2,1.15,55.0,CASE-06,Oxygen-only decline,120,1,1,1,16,[56],"{""0"": 16}"
+B3,1.15,75.0,CASE-06,Oxygen-only decline,120,1,1,1,28,[68],"{""0"": 28}"
+B3-no-slope,1.15,75.0,CASE-06,Oxygen-only decline,120,1,1,1,28,[68],"{""0"": 28}"
+B1,1.0,55.0,CASE-07,Isolated heart-rate rise,120,0,0,0,0,[],{}
+B2,1.15,55.0,CASE-07,Isolated heart-rate rise,120,0,0,0,0,[],{}
+B3,1.15,75.0,CASE-07,Isolated heart-rate rise,120,0,0,0,0,[],{}
+B3-no-slope,1.15,75.0,CASE-07,Isolated heart-rate rise,120,0,0,0,0,[],{}
+B1,1.0,55.0,CASE-08,Unstable initialization,120,1,1,1,0,[60],"{""0"": 0}"
+B2,1.15,55.0,CASE-08,Unstable initialization,120,1,1,1,0,[60],"{""0"": 0}"
+B3,1.15,75.0,CASE-08,Unstable initialization,120,1,1,1,0,[60],"{""0"": 0}"
+B3-no-slope,1.15,75.0,CASE-08,Unstable initialization,120,1,1,1,0,[60],"{""0"": 0}"
+B1,1.0,55.0,CASE-09,Incomplete initialization,120,1,1,1,0,[55],"{""0"": 0}"
+B2,1.15,55.0,CASE-09,Incomplete initialization,120,1,1,1,0,[55],"{""0"": 0}"
+B3,1.15,75.0,CASE-09,Incomplete initialization,120,1,1,1,0,[55],"{""0"": 0}"
+B3-no-slope,1.15,75.0,CASE-09,Incomplete initialization,120,1,1,1,0,[55],"{""0"": 0}"
+B1,1.0,55.0,CASE-10,Recovery before acknowledgment,120,1,1,1,0,[40],"{""0"": 0}"
+B2,1.15,55.0,CASE-10,Recovery before acknowledgment,120,1,1,1,0,[40],"{""0"": 0}"
+B3,1.15,75.0,CASE-10,Recovery before acknowledgment,120,1,1,1,0,[40],"{""0"": 0}"
+B3-no-slope,1.15,75.0,CASE-10,Recovery before acknowledgment,120,1,1,1,0,[40],"{""0"": 0}"
+B1,1.0,55.0,CASE-11,Acknowledgment during worsening,120,1,1,1,0,[40],"{""0"": 0}"
+B2,1.15,55.0,CASE-11,Acknowledgment during worsening,120,1,1,1,0,[40],"{""0"": 0}"
+B3,1.15,75.0,CASE-11,Acknowledgment during worsening,120,1,1,1,0,[40],"{""0"": 0}"
+B3-no-slope,1.15,75.0,CASE-11,Acknowledgment during worsening,120,1,1,1,0,[40],"{""0"": 0}"
+B1,1.0,55.0,CASE-12,Two episodes after recovery,120,2,2,2,0,"[40, 75]","{""0"": 0, ""1"": 0}"
+B2,1.15,55.0,CASE-12,Two episodes after recovery,120,2,2,2,0,"[40, 75]","{""0"": 0, ""1"": 0}"
+B3,1.15,75.0,CASE-12,Two episodes after recovery,120,2,2,2,0,"[40, 75]","{""0"": 0, ""1"": 0}"
+B3-no-slope,1.15,75.0,CASE-12,Two episodes after recovery,120,2,2,2,0,"[40, 75]","{""0"": 0, ""1"": 0}"
